@@ -3,14 +3,18 @@
   <groupId>org.wysaid</groupId>
   <artifactId>gpuimage-plus</artifactId>
   <versioning>
-    <latest>3.2.0-16k</latest>
-    <release>3.2.0-16k</release>
+    <latest>3.2.1-16k</latest>
+    <release>3.2.1-16k</release>
     <versions>
       <version>3.2.0-min</version>
       <version>3.2.0-16k-min</version>
       <version>3.2.0</version>
       <version>3.2.0-16k</version>
+      <version>3.2.1-min</version>
+      <version>3.2.1-16k-min</version>
+      <version>3.2.1</version>
+      <version>3.2.1-16k</version>
     </versions>
-    <lastUpdated>20260311185456</lastUpdated>
+    <lastUpdated>20261126161515</lastUpdated>
   </versioning>
 </metadata>
