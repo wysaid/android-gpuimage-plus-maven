@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <metadata>
   <groupId>org.wysaid</groupId>
   <artifactId>gpuimage-plus</artifactId>
   <versioning>
-    <latest>3.2.1-16k</latest>
-    <release>3.2.1-16k</release>
+    <latest>3.2.2-16k</latest>
+    <release>3.2.2-16k</release>
     <versions>
       <version>3.2.0-min</version>
       <version>3.2.0-16k-min</version>
@@ -14,7 +14,11 @@
       <version>3.2.1-16k-min</version>
       <version>3.2.1</version>
       <version>3.2.1-16k</version>
+      <version>3.2.2-min</version>
+      <version>3.2.2-16k-min</version>
+      <version>3.2.2</version>
+      <version>3.2.2-16k</version>
     </versions>
-    <lastUpdated>20261126161515</lastUpdated>
+    <lastUpdated>20261128163043</lastUpdated>
   </versioning>
 </metadata>
